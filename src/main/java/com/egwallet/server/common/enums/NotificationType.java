@@ -1,0 +1,5 @@
+package com.egwallet.server.common.enums;
+public enum NotificationType {
+    BUDGET_ALERT, GOAL_ACHIEVED, DEBT_REMINDER, DEBT_OVERDUE,
+    WEEKLY_SUMMARY, MONTHLY_SUMMARY, PAYMENT_SUCCESS, PAYMENT_FAILED, SYSTEM
+}
